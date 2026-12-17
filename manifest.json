@@ -1,0 +1,27 @@
+{
+  "name": "ケイサンアタック｜一人でやる計算タイムアタック",
+  "short_name": "ケイサンアタック",
+  "description": "レベル：①たし算・ひき算 ②かけ算・わり算 ③正負の数の加減 ④正負の数の乗除・累乗 ⑤分数（約分して答える） ⑥小数 ⑦一次方程式 ⑧平方根（√72→6√2） ⑨四則の混じった計算。モード：10問タイム（速さ）／60秒（数）／サバイバル（",
+  "id": "/keisan-attack/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f97316",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
